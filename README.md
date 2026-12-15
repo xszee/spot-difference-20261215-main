@@ -1,8 +1,8 @@
 # 🏮 Lantern Market — Spot the Difference
 
-[![make.fun bounty](https://make.fun/badge/bounty/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![make.fun entry](https://make.fun/badge/entry/best-spot-the-difference-game-20261215-0400/xszee/spot-difference-20261215-main.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400)
-[![make.fun repo](https://make.fun/badge/repo/xszee/spot-difference-20261215-main.svg)](https://github.com/xszee/spot-difference-20261215-main)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/xszee/spot-difference-20261215-main/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/xszee/spot-difference-20261215-main/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 Entry for the make.fun bounty **“Make the best spot the difference game”**:
 https://make.fun/c/best-spot-the-difference-game-20261215-0400
